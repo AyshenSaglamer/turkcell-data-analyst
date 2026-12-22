@@ -146,3 +146,23 @@ print(validate_phone_numbers(["905551234567", "05551234567", "abc"]))
 
 # Class ve OOP => Yapay zeka ile çalışma konusu.
 # Modüler yapı ve kütüphaneler. => 19:05
+
+#Entrypoint => programın ilk açılacağı dosya. Program.cs main.py Application.java
+
+#Modül => başka dosya, o dosyanın içindeki yapılar
+import db # db.py dosyasını burda kullanmak istiyorum. -> Projemdeki farklı bir modül.
+# import math # pythonın içinde built-in modül
+from math import cos as cosine, sin  # pythonın içinde built-in modül
+
+import requests
+# 3. tip => 3rd party modüller
+db.connect_to_db()
+#math.cos(0)
+cosine(0)
+sin(90)
+# pythonda postgresql'e bağlanacak kodu => yazabiliriz.
+# 1000+ satırlık kodu zaten yazmış, paket olarak yayınlamış.
+
+# http isteği atmak
+
+## Docker'da postgresql kuracağız, Modelleme ve SQL öğrenicez.
